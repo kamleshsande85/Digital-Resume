@@ -2,7 +2,7 @@
 
 A professional, responsive web-based digital resume built to showcase my expertise, practical projects, and professional background as an aspiring **Network Engineer / NOC Engineer**. 
 
-🔗 **Live Portfolio:** [View Website](https://kamleshsande85.github.io/Digital-Resume/) *(or your deployed link)*
+🔗 **Live Portfolio:** [View Website](https://kamleshsande85.github.io/Digital-Resume/)
 
 ---
 
